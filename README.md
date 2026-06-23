@@ -1,4 +1,4 @@
-# AI & Machine Learning FAQ Chatbot
+# Simple FAQ Chatbot
 
 ## Overview
 
