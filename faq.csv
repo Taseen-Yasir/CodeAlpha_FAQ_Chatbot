@@ -1,0 +1,51 @@
+Question,Answer
+What is AI?,Artificial Intelligence is the simulation of human intelligence in machines.
+What is Machine Learning?,Machine Learning is a subset of AI that learns patterns from data.
+What is Deep Learning?,Deep Learning uses multi-layer neural networks to learn complex patterns.
+What is NLP?,Natural Language Processing helps computers understand human language.
+What is Computer Vision?,Computer Vision enables computers to interpret images and videos.
+What is Python?,Python is a popular programming language widely used in AI and data science.
+What is supervised learning?,Supervised learning trains a model using labeled data.
+What is unsupervised learning?,Unsupervised learning finds hidden patterns in unlabeled data.
+What is reinforcement learning?,Reinforcement learning learns through rewards and penalties.
+What is overfitting?,Overfitting occurs when a model performs well on training data but poorly on new data.
+What is underfitting?,Underfitting occurs when a model cannot capture the underlying pattern of the data.
+What is a dataset?,A dataset is a collection of data used for training and testing models.
+What is training data?,Training data is used to teach a machine learning model.
+What is test data?,Test data is used to evaluate model performance.
+What is validation data?,Validation data is used to tune model parameters.
+What is feature engineering?,Feature engineering involves creating useful input features from raw data.
+What is a feature?,A feature is an individual measurable property used as model input.
+What is a label?,A label is the target value a model tries to predict.
+What is classification?,Classification predicts categories or classes.
+What is regression?,Regression predicts continuous numerical values.
+What is clustering?,Clustering groups similar data points together.
+What is KNN?,K-Nearest Neighbors is a simple algorithm based on nearest data points.
+What is Decision Tree?,A Decision Tree makes predictions using a tree-like structure of decisions.
+What is Random Forest?,Random Forest combines multiple decision trees for better predictions.
+What is SVM?,Support Vector Machine separates classes using an optimal boundary.
+What is Naive Bayes?,Naive Bayes is a probabilistic classification algorithm.
+What is Logistic Regression?,Logistic Regression is a classification algorithm for binary outcomes.
+What is Linear Regression?,Linear Regression predicts values using a linear relationship.
+What is CNN?,Convolutional Neural Networks are used mainly for image processing.
+What is RNN?,Recurrent Neural Networks process sequential data.
+What is LSTM?,LSTM is a type of RNN designed for long-term dependencies.
+What is an epoch?,An epoch is one complete pass through the training dataset.
+What is batch size?,Batch size is the number of samples processed before updating model weights.
+What is learning rate?,Learning rate controls how much model weights change during training.
+What is gradient descent?,Gradient descent is an optimization algorithm used to minimize loss.
+What is loss function?,A loss function measures prediction error.
+What is accuracy?,Accuracy is the percentage of correct predictions.
+What is precision?,Precision measures how many predicted positives are actually positive.
+What is recall?,Recall measures how many actual positives are correctly identified.
+What is F1 score?,F1 score is the harmonic mean of precision and recall.
+What is confusion matrix?,A confusion matrix summarizes classification results.
+What is ROC curve?,ROC curve evaluates classification performance at different thresholds.
+What is AUC?,AUC measures the area under the ROC curve.
+What is cross validation?,Cross validation evaluates model performance using multiple data splits.
+What is normalization?,Normalization scales data into a standard range.
+What is standardization?,Standardization transforms data to have zero mean and unit variance.
+What is dimensionality reduction?,Dimensionality reduction reduces the number of features.
+What is PCA?,Principal Component Analysis reduces dimensions while preserving information.
+What is transfer learning?,Transfer learning uses knowledge from a pre-trained model.
+What is explainable AI?,Explainable AI helps humans understand AI decisions.
